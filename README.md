@@ -25,7 +25,7 @@ The main tables I used are orders, order items, products, product category trans
 - Health and beauty was the largest category by product revenue, at about R$1.23 million, followed by watches and gifts and bed, bath and table.
 - Only 2,801 of 93,358 customers, about 3.0%, placed more than one delivered order. Repeat buying was rare in this period.
 - Late deliveries had much worse reviews: 2.27 out of 5 on average, compared with 4.29 for orders delivered on time or early. An order counts as late if it arrived after the promised day.
--The main results are in `results/summary.md`. I ran the queries in SQLite.
+- The main results are in `results/summary.md`. I ran the queries in SQLite.
 
 ## Limits
 
