@@ -1,7 +1,7 @@
 -- Question: did orders delivered after the estimated date get worse reviews?
 SELECT
     CASE
-        WHEN o.order_delivered_customer_date > o.order_estimated_delivery_date
+        WHEN date(o.order_delivered_customer_date) > date(o.order_estimated_delivery_date)
             THEN 'late'
         ELSE 'on time or early'
     END AS delivery_timing,
