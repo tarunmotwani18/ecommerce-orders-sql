@@ -24,5 +24,5 @@ Monthly product revenue rose from R$111,798 in 2017-01 to R$987,765 in 2017-11, 
 
 | Delivery timing | Reviewed orders | Average review score |
 | --- | ---: | ---: |
-| Late | 7,661 | 2.57 |
-| On time or early | 88,171 | 4.29 |
+| Late | 6,381 | 2.27 |
+| On time or early | 89,443 | 4.29 |
