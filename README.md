@@ -24,9 +24,8 @@ The main tables I used are orders, order items, products, product category trans
 - Monthly product revenue grew from about R$112k in January 2017 to a peak of about R$988k in November 2017. In 2018 it stayed high, roughly R$826k to R$978k a month from January to August.
 - Health and beauty was the largest category by product revenue, at about R$1.23 million, followed by watches and gifts and bed, bath and table.
 - Only 2,801 of 93,358 customers, about 3.0%, placed more than one delivered order. Repeat buying was rare in this period.
-- Late deliveries had much worse reviews: 2.57 out of 5 on average, compared with 4.29 for orders delivered on time or early.
-
-The full query outputs are in `results/summary.md`.
+- Late deliveries had much worse reviews: 2.27 out of 5 on average, compared with 4.29 for orders delivered on time or early. An order counts as late if it arrived after the promised day.
+The main results are in `results/summary.md`. I ran the queries in SQLite.
 
 ## Limits
 
